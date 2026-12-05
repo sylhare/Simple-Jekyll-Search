@@ -6,7 +6,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        browser: [chrome, firefox]
+        browser: [electron, firefox]
     steps:
       - uses: actions/checkout@v7
       - name: Setup Node.js
